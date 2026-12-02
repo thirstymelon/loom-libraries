@@ -1,45 +1,28 @@
-# Loom Libraries
+# Loom Ecosystem Libraries & Toolchains
 
-Official packages and frameworks for the [Loom Programming Language](https://github.com/thirstymelon/Loom).
+Central repository for official Loom runtime libraries, board support packages (BSPs), and native toolchains.
 
-## Installation
-
-Install packages using the `loom` CLI:
-
-```bash
-loom get <library>
-```
-
-Example:
-```bash
-loom get hash
-```
-
-## Packages
-
-| Library | Version | Description |
-|---|---|---|
-| [`hash`](libraries/hash/) | `1.0.0` | Cryptographic digests (SHA-256, SHA-512, MD5, SHA-1), HMAC, 64-bit FNV-1a, and streaming file checksums. |
-
-## License
-
-[MIT](LICENSE)
+---
 
 ## Toolchains
 
-Install hardware toolchains using the `loom` CLI:
+| Toolchain | Target | Description |
+| :--- | :--- | :--- |
+| **`native`** | `arm64-apple-darwin` / `x86_64-linux` | Host desktop operating system development toolchain. |
+| **`rp2040`** | `thumbv6m-none-eabi` | Bare-metal firmware development for Raspberry Pi Pico & RP2040 microcontrollers. |
+| **`loom-lasm`** | `arm64-apple-darwin` (Mach-O / ELF) | **Low-Level Assembly Replacement Toolchain (`*.lasm`)**. Supports physical register aliasing, Volatile MMIO, and direct LLVM `-O3` machine code generation. |
 
+---
+
+## Installing & Activating `loom-lasm`
+
+To activate `loom-lasm` globally:
 ```bash
-# Download and install RP2040 embedded toolchain
-loom get toolchain rp2040
-
-# Set active toolchain
-loom set toolchain rp2040
-
-# Switch back to native host toolchain
-loom set toolchain native
+loom use loom-lasm
 ```
 
-| Toolchain | Version | Target | Description |
-|---|---|---|---|
-| [`rp2040`](toolchains/rp2040/) | `1.5.0` | `thumbv6m-none-eabi` | Loom RP2040 Embedded Bare-Metal Toolchain (ARM Cortex-M0+) |
+To compile a project containing `*.lasm` files:
+```bash
+loom build
+loom run
+```

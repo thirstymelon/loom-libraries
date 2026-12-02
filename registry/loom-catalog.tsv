@@ -1,4 +1,5 @@
 # Loom Package Registry Catalog
 Kind	Name	Version	URL	Hash(SHA256)
 library	Hash	1.0.0	https://github.com/thirstymelon/loom-libraries/releases/download/v1.0.0/hash-1.0.0.tar.gz	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
-toolchain	rp2040	1.5.0	https://github.com/thirstymelon/loom-libraries/releases/download/v1.5.0/rp2040-1.5.0.tar.gz	80a83157ab0f275e46d680d24dc4574a75deeaaa0ba93414005401e4a39c60e7
+toolchain	rp2040	1.7.0	https://github.com/thirstymelon/loom-libraries/releases/download/v1.7.0/rp2040-1.7.0.tar.gz	9c371a4a258b6ca12a2d4b64d3460c0d07ca2dcdc4b8904def40067b50a94af3
+toolchain	loom-lasm	1.7.0	https://github.com/thirstymelon/loom-libraries/releases/download/v1.7.0/loom-lasm-1.7.0.tar.gz	ffaaad3f3ec748292b8d894965cf34ad1b9e85cf662eee9043f72ed4387b037d
